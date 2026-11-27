@@ -1,7 +1,7 @@
 # Valkcraft
 
 A small Minecraft-like game written in [Valk](https://valk-lang.dev), on top of
-[valk-raylib](https://github.com/ctxcode/valk-raylib). Endless worlds of hills, beaches,
+[valk-raylib](https://github.com/zikue/valk-raylib). Endless worlds of hills, beaches,
 forests and mountains, with caves below; survival with crafting, tools and animals, or
 creative with every block.
 
@@ -12,12 +12,12 @@ creative with every block.
 ## Play
 
 It needs Valk 0.8.1 or newer, and raylib 6.0. With raylib installed (`pacman -S raylib`,
-`brew install raylib`, see [valk-raylib](https://github.com/ctxcode/valk-raylib#requirements))
+`brew install raylib`, see [valk-raylib](https://github.com/zikue/valk-raylib#requirements))
 it uses that one; otherwise `make deps` downloads raylib's own build of it into
 `vendor/raylib`.
 
 ```sh
-git clone https://github.com/ctxcode/valk-example-game
+git clone https://github.com/zikue/valk-example-game
 cd valk-example-game
 make deps       # valk-raylib, and raylib when the system has none
 make run
